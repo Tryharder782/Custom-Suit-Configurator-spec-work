@@ -1,0 +1,11 @@
+Model Information:
+* title:	suit
+* source:	https://sketchfab.com/3d-models/suit-563b5009b3e343d0bc06fcd17121809a
+* author:	fake gman (https://sketchfab.com/tricky_modeler)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "suit" (https://sketchfab.com/3d-models/suit-563b5009b3e343d0bc06fcd17121809a) by fake gman (https://sketchfab.com/tricky_modeler) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
